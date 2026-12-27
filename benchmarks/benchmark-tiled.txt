@@ -1,0 +1,19 @@
+adapter=Intel(R) Iris(R) Xe Graphics
+frame 0 updated=1048576 reference_ms=0.888 cached_ms=0.883 mismatches=0
+frame 1 updated=0 reference_ms=0.884 cached_ms=0.168 mismatches=0
+frame 2 updated=0 reference_ms=0.879 cached_ms=0.166 mismatches=0
+frame 3 updated=12544 reference_ms=0.872 cached_ms=0.212 mismatches=0
+frame 4 updated=15872 reference_ms=0.901 cached_ms=0.217 mismatches=0
+frame 5 updated=17408 reference_ms=0.891 cached_ms=0.227 mismatches=0
+frame 6 updated=0 reference_ms=0.890 cached_ms=0.151 mismatches=0
+frame 7 updated=1048576 reference_ms=0.895 cached_ms=0.878 mismatches=0
+frame 8 updated=12544 reference_ms=0.891 cached_ms=0.191 mismatches=0
+frame 9 updated=0 reference_ms=0.879 cached_ms=0.184 mismatches=0
+frame 10 updated=18944 reference_ms=0.887 cached_ms=0.219 mismatches=0
+frame 11 updated=6400 reference_ms=0.892 cached_ms=0.192 mismatches=0
+frame 12 updated=0 reference_ms=0.872 cached_ms=0.174 mismatches=0
+frame 13 updated=1048576 reference_ms=0.882 cached_ms=0.883 mismatches=0
+frame 14 updated=8192 reference_ms=0.869 cached_ms=0.187 mismatches=0
+frame 15 updated=4096 reference_ms=0.894 cached_ms=0.189 mismatches=0
+verified_frames=16 mismatched_pixels=0 timestamp_pairs=15 dirty_texel_fraction=0.139
+reference_mean_ms=0.885 cached_mean_ms=0.282 gpu_time_saved_percent=68.097
